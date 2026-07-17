@@ -295,3 +295,7 @@ MIT License
 ## 🤖 FanPilot AI Assistant
 
 ![FanPilot AI](docs/pg3.jpg)
+
+## 📸 Tavily API usage (Gets LIVE Updates about FIFA)
+
+![FIFA FanPilot AI](docs/latestNews.jpg)
