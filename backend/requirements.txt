@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+groq
+python-dotenv
+pydantic
+httpx
+python-multipart
+pillow
+qrcode

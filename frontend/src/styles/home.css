@@ -1,0 +1,423 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#020617;
+}
+
+.home{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(2,6,23,.82),
+        rgba(2,6,23,.92)
+    ),
+    url("../assets/stadium.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding:40px;
+}
+
+
+.features{
+
+    margin-top:25px;
+
+    display:flex;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+}
+
+.feature{
+
+    background:rgba(255,255,255,.08);
+
+    padding:12px 22px;
+
+    border-radius:50px;
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.chat-card{
+
+    width:700px;
+    max-width:90%;
+
+    padding:28px;
+
+    border-radius:28px;
+
+    background: rgba(255,255,255,.16);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.20);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.45);
+
+    text-align:center;
+}
+
+.chat-title{
+
+    font-size:34px;
+    font-weight:700;
+
+    color:white;
+
+    margin-bottom:30px;
+}
+
+.reply{
+
+    margin-top:30px;
+
+    text-align:left;
+
+    background:rgba(255,255,255,.10);
+
+    padding:22px;
+
+    border-radius:18px;
+
+    color:white;
+
+    line-height:1.9;
+
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.hero-trophy{
+    width:110px;
+    height:140px;
+
+    object-fit:cover;
+    object-position:center;
+
+    border-radius:12px;
+
+    mix-blend-mode:screen;
+
+    filter:
+      brightness(1.2)
+      drop-shadow(0 0 20px rgba(255,215,0,.6));
+
+    display:block;
+    margin:15px auto;
+}
+.hero-trophy:hover{
+    transform: scale(1.08);
+}
+
+.hero{
+
+    margin-bottom:20px;
+}
+
+.chat-card{
+
+    margin-top:25px;
+}
+
+.chat-history{
+
+    margin-top:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+.user-message{
+
+    align-self:flex-end;
+
+    max-width:80%;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:15px 18px;
+
+    border-radius:18px 18px 4px 18px;
+
+    text-align:left;
+
+    line-height:1.7;
+}
+.ai-message{
+
+    margin-top:25px;
+
+    width:100%;
+
+    background:rgba(255,255,255,.10);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:18px;
+
+    padding:20px;
+
+    color:white;
+
+    text-align:left;
+
+    line-height:1.8;
+}
+
+.ai-message strong{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-size:18px;
+}
+
+.chat-input-container{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.chat-input{
+
+    flex:1;
+
+    height:58px;
+
+    padding:0 22px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:white;
+
+    font-size:17px;
+}
+
+.chat-input::placeholder{
+
+    color:rgba(255,255,255,.65);
+}
+
+.chat-input:focus{
+
+    border:1px solid #3b82f6;
+
+    box-shadow:0 0 15px rgba(59,130,246,.35);
+}
+
+.send-btn{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    flex-shrink:0;
+}
+
+.send-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:scale(1.08);
+}
+
+/* ===========================================
+   MICROPHONE BUTTON
+=========================================== */
+
+.mic-btn{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:rgba(255,255,255,.12);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    position:relative;
+
+    transition:.25s;
+
+    flex-shrink:0;
+
+    backdrop-filter:blur(12px);
+}
+
+.mic-btn svg{
+
+    font-size:22px;
+}
+
+.mic-btn:hover{
+
+    background:rgba(255,255,255,.18);
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 15px rgba(255,255,255,.15);
+}
+
+
+/* ===========================================
+   LISTENING STATE
+=========================================== */
+
+.mic-btn.listening{
+
+    color:#ff4d4f;
+
+    box-shadow:0 0 18px rgba(255,77,79,.35);
+}
+
+
+/* ===========================================
+   RECORDING DOT
+=========================================== */
+
+.record-dot{
+
+    position:absolute;
+
+    right:13px;
+
+    bottom:13px;
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:50%;
+
+    background:#ff3b30;
+
+    animation:pulseRecord 1.2s infinite;
+}
+
+@keyframes pulseRecord{
+
+    0%{
+
+        transform:scale(.8);
+
+        opacity:1;
+    }
+
+    50%{
+
+        transform:scale(1.5);
+
+        opacity:.35;
+    }
+
+    100%{
+
+        transform:scale(.8);
+
+        opacity:1;
+    }
+}
+
+
+/* ===========================================
+   AI RESPONSE ANIMATION
+=========================================== */
+
+.ai-message{
+
+    animation:fadeReply .35s ease;
+}
+
+@keyframes fadeReply{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(10px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
