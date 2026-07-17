@@ -7,3 +7,4 @@ httpx
 python-multipart
 pillow
 qrcode
+tavily-python==0.7.12
